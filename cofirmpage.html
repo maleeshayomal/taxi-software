@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Lanka Ride Tours - Book Your Ride</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#1142d4",
+                        "primary-dark": "#0a2a8c",
+                        "accent": "#fbbf24", 
+                        "accent-hover": "#f59e0b",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#101522",
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans", "sans-serif"],
+                        "body": ["Plus Jakarta Sans", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-[#111318] dark:text-white font-display min-h-screen flex flex-col">
+<!-- Header -->
+<header class="sticky top-0 z-50 flex items-center justify-between whitespace-nowrap border-b border-solid border-b-[#f0f1f4] dark:border-gray-800 bg-white dark:bg-[#111318] px-10 py-3 shadow-sm">
+<div class="flex items-center gap-4 text-[#111318] dark:text-white">
+<div class="size-8 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-3xl">local_taxi</span>
+</div>
+<h2 class="text-[#111318] dark:text-white text-xl font-bold leading-tight tracking-[-0.015em]">Lanka Ride Tours</h2>
+</div>
+<div class="hidden md:flex flex-1 justify-end gap-8">
+<div class="flex items-center gap-9">
+<a class="text-[#111318] dark:text-gray-200 text-sm font-medium leading-normal hover:text-primary transition-colors" href="#">Home</a>
+<a class="text-[#111318] dark:text-gray-200 text-sm font-medium leading-normal hover:text-primary transition-colors" href="#">Fleet</a>
+<a class="text-[#111318] dark:text-gray-200 text-sm font-medium leading-normal hover:text-primary transition-colors" href="#">Packages</a>
+<a class="text-[#111318] dark:text-gray-200 text-sm font-medium leading-normal hover:text-primary transition-colors" href="#">Contact Support</a>
+</div>
+<button class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-6 bg-primary hover:bg-primary-dark transition-colors text-white text-sm font-bold leading-normal tracking-[0.015em] shadow-md hover:shadow-lg">
+<span class="truncate">Log In</span>
+</button>
+</div>
+<div class="md:hidden">
+<span class="material-symbols-outlined text-2xl cursor-pointer">menu</span>
+</div>
+</header>
+<!-- Main Content -->
+<main class="flex-grow flex flex-col items-center justify-center py-12 px-4 sm:px-6 lg:px-8 bg-background-light dark:bg-background-dark bg-[url('https://images.unsplash.com/photo-1588258524675-c61d5e4b2d8e?q=80&amp;w=2070&amp;auto=format&amp;fit=crop')] bg-cover bg-center bg-no-repeat bg-fixed relative">
+<!-- Overlay for readability -->
+<div class="absolute inset-0 bg-white/90 dark:bg-background-dark/90 backdrop-blur-sm z-0"></div>
+<div class="relative z-10 w-full max-w-5xl flex flex-col gap-8">
+<!-- Hero Text -->
+<div class="text-center space-y-2">
+<h1 class="text-4xl font-black tracking-tight text-[#111318] dark:text-white sm:text-5xl">Book Your Sri Lankan Adventure</h1>
+<p class="text-lg text-gray-600 dark:text-gray-300 max-w-2xl mx-auto">Reliable, comfortable, and professional transport services across the island.</p>
+</div>
+<!-- Booking Card -->
+<div class="bg-white dark:bg-[#1e2330] rounded-2xl shadow-xl overflow-hidden border border-gray-100 dark:border-gray-800">
+<div class="p-8 sm:p-10">
+<form action="#" class="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-6" method="POST">
+<!-- Section 1: Personal Details -->
+<div class="md:col-span-2 pb-2 border-b border-gray-100 dark:border-gray-700 mb-2">
+<h3 class="text-lg font-bold text-[#111318] dark:text-white flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">person</span>
+                                Contact Information
+                            </h3>
+</div>
+<div class="space-y-2">
+<label class="text-sm font-semibold text-[#111318] dark:text-gray-200" for="fullName">Full Name</label>
+<div class="relative">
+<input class="block w-full rounded-lg border-gray-300 dark:border-gray-600 bg-gray-50 dark:bg-gray-800 text-[#111318] dark:text-white shadow-sm focus:border-primary focus:ring-primary sm:text-base py-3 pl-4" id="fullName" name="fullName" placeholder="e.g. John Doe" type="text"/>
+</div>
+</div>
+<div class="space-y-2">
+<label class="text-sm font-semibold text-[#111318] dark:text-gray-200" for="whatsapp">WhatsApp Number</label>
+<div class="relative">
+<div class="absolute inset-y-0 left-0 flex items-center pl-3 pointer-events-none text-green-600">
+<span class="material-symbols-outlined text-[20px]">chat</span>
+</div>
+<input class="block w-full rounded-lg border-gray-300 dark:border-gray-600 bg-gray-50 dark:bg-gray-800 text-[#111318] dark:text-white shadow-sm focus:border-primary focus:ring-primary sm:text-base py-3 pl-10" id="whatsapp" name="whatsapp" placeholder="+94 77 123 4567" type="tel"/>
+</div>
+<p class="text-xs text-gray-500 dark:text-gray-400">We use WhatsApp for driver coordination.</p>
+</div>
+<!-- Section 2: Trip Details -->
+<div class="md:col-span-2 pb-2 border-b border-gray-100 dark:border-gray-700 mb-2 mt-4">
+<h3 class="text-lg font-bold text-[#111318] dark:text-white flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">map</span>
+                                Trip Details
+                            </h3>
+</div>
+<div class="space-y-2">
+<label class="text-sm font-semibold text-[#111318] dark:text-gray-200" for="pickup">Pickup Location</label>
+<div class="relative">
+<div class="absolute inset-y-0 left-0 flex items-center pl-3 pointer-events-none text-gray-400">
+<span class="material-symbols-outlined text-[20px]">location_on</span>
+</div>
+<input class="block w-full rounded-lg border-gray-300 dark:border-gray-600 bg-gray-50 dark:bg-gray-800 text-[#111318] dark:text-white shadow-sm focus:border-primary focus:ring-primary sm:text-base py-3 pl-10" id="pickup" name="pickup" placeholder="e.g. Bandaranaike Airport" type="text"/>
+</div>
+</div>
+<div class="space-y-2">
+<label class="text-sm font-semibold text-[#111318] dark:text-gray-200" for="drop">Drop Location</label>
+<div class="relative">
+<div class="absolute inset-y-0 left-0 flex items-center pl-3 pointer-events-none text-gray-400">
+<span class="material-symbols-outlined text-[20px]">flag</span>
+</div>
+<input class="block w-full rounded-lg border-gray-300 dark:border-gray-600 bg-gray-50 dark:bg-gray-800 text-[#111318] dark:text-white shadow-sm focus:border-primary focus:ring-primary sm:text-base py-3 pl-10" id="drop" name="drop" placeholder="e.g. Kandy City Center" type="text"/>
+</div>
+</div>
+<div class="space-y-2 md:col-span-2">
+<label class="text-sm font-semibold text-[#111318] dark:text-gray-200" for="date">Travel Start Date</label>
+<div class="relative">
+<div class="absolute inset-y-0 left-0 flex items-center pl-3 pointer-events-none text-gray-400">
+<span class="material-symbols-outlined text-[20px]">calendar_month</span>
+</div>
+<input class="block w-full rounded-lg border-gray-300 dark:border-gray-600 bg-gray-50 dark:bg-gray-800 text-[#111318] dark:text-white shadow-sm focus:border-primary focus:ring-primary sm:text-base py-3 pl-10" id="date" name="date" type="date"/>
+</div>
+</div>
+<div class="space-y-2 md:col-span-2">
+<label class="text-sm font-semibold text-[#111318] dark:text-gray-200" for="route">Travel Route / Itinerary</label>
+<textarea class="block w-full rounded-lg border-gray-300 dark:border-gray-600 bg-gray-50 dark:bg-gray-800 text-[#111318] dark:text-white shadow-sm focus:border-primary focus:ring-primary sm:text-base py-3 pl-4" id="route" name="route" placeholder="Briefly describe your planned route (e.g. Colombo -&gt; Pinnawala -&gt; Kandy -&gt; Nuwara Eliya)" rows="3"></textarea>
+</div>
+<!-- Section 3: Vehicle Selection -->
+<div class="md:col-span-2 pb-2 border-b border-gray-100 dark:border-gray-700 mb-2 mt-4">
+<h3 class="text-lg font-bold text-[#111318] dark:text-white flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">directions_car</span>
+                                Select Vehicle
+                            </h3>
+</div>
+<div class="md:col-span-2 grid grid-cols-1 sm:grid-cols-3 gap-4">
+<!-- Car Option -->
+<label class="relative flex flex-col cursor-pointer rounded-xl border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-800 p-4 shadow-sm focus:outline-none hover:border-primary dark:hover:border-primary hover:bg-gray-50 dark:hover:bg-gray-750 transition-all group">
+<input checked="" class="sr-only peer" name="vehicle-type" type="radio" value="car"/>
+<span class="absolute top-4 right-4 text-gray-300 peer-checked:text-primary">
+<span class="material-symbols-outlined">check_circle</span>
+</span>
+<div class="flex flex-col items-center">
+<div class="p-3 rounded-full bg-blue-50 dark:bg-blue-900/30 text-primary mb-3 group-hover:bg-blue-100 dark:group-hover:bg-blue-900/50 transition-colors">
+<span class="material-symbols-outlined text-3xl">directions_car</span>
+</div>
+<span class="block text-sm font-bold text-gray-900 dark:text-white">Sedan Car</span>
+<span class="mt-1 flex items-center text-xs text-gray-500 dark:text-gray-400">
+<span class="material-symbols-outlined text-[14px] mr-1">person</span> Max 3 Pax
+                                    </span>
+</div>
+<span aria-hidden="true" class="pointer-events-none absolute -inset-px rounded-xl border-2 border-transparent peer-checked:border-primary"></span>
+</label>
+<!-- Van Option -->
+<label class="relative flex flex-col cursor-pointer rounded-xl border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-800 p-4 shadow-sm focus:outline-none hover:border-primary dark:hover:border-primary hover:bg-gray-50 dark:hover:bg-gray-750 transition-all group">
+<input class="sr-only peer" name="vehicle-type" type="radio" value="van"/>
+<span class="absolute top-4 right-4 text-gray-300 peer-checked:text-primary">
+<span class="material-symbols-outlined">check_circle</span>
+</span>
+<div class="flex flex-col items-center">
+<div class="p-3 rounded-full bg-blue-50 dark:bg-blue-900/30 text-primary mb-3 group-hover:bg-blue-100 dark:group-hover:bg-blue-900/50 transition-colors">
+<span class="material-symbols-outlined text-3xl">airport_shuttle</span>
+</div>
+<span class="block text-sm font-bold text-gray-900 dark:text-white">KDH Van</span>
+<span class="mt-1 flex items-center text-xs text-gray-500 dark:text-gray-400">
+<span class="material-symbols-outlined text-[14px] mr-1">person</span> Max 7 Pax
+                                    </span>
+</div>
+<span aria-hidden="true" class="pointer-events-none absolute -inset-px rounded-xl border-2 border-transparent peer-checked:border-primary"></span>
+</label>
+<!-- SUV Option -->
+<label class="relative flex flex-col cursor-pointer rounded-xl border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-800 p-4 shadow-sm focus:outline-none hover:border-primary dark:hover:border-primary hover:bg-gray-50 dark:hover:bg-gray-750 transition-all group">
+<input class="sr-only peer" name="vehicle-type" type="radio" value="suv"/>
+<span class="absolute top-4 right-4 text-gray-300 peer-checked:text-primary">
+<span class="material-symbols-outlined">check_circle</span>
+</span>
+<div class="flex flex-col items-center">
+<div class="p-3 rounded-full bg-blue-50 dark:bg-blue-900/30 text-primary mb-3 group-hover:bg-blue-100 dark:group-hover:bg-blue-900/50 transition-colors">
+<span class="material-symbols-outlined text-3xl">toys</span>
+</div>
+<span class="block text-sm font-bold text-gray-900 dark:text-white">Luxury SUV</span>
+<span class="mt-1 flex items-center text-xs text-gray-500 dark:text-gray-400">
+<span class="material-symbols-outlined text-[14px] mr-1">person</span> Max 4 Pax
+                                    </span>
+</div>
+<span aria-hidden="true" class="pointer-events-none absolute -inset-px rounded-xl border-2 border-transparent peer-checked:border-primary"></span>
+</label>
+</div>
+<!-- Section 4: Special Requests -->
+<div class="md:col-span-2 mt-4 space-y-2">
+<label class="text-sm font-semibold text-[#111318] dark:text-gray-200" for="special">Special Requests <span class="font-normal text-gray-500 text-xs">(Optional)</span></label>
+<textarea class="block w-full rounded-lg border-gray-300 dark:border-gray-600 bg-gray-50 dark:bg-gray-800 text-[#111318] dark:text-white shadow-sm focus:border-primary focus:ring-primary sm:text-base py-3 pl-4" id="special" name="special" placeholder="Need a child seat, specific music, or extra luggage space?" rows="2"></textarea>
+</div>
+<!-- CTA -->
+<div class="md:col-span-2 pt-6">
+<button class="w-full flex justify-center items-center py-4 px-8 border border-transparent rounded-lg shadow-lg text-lg font-bold text-gray-900 bg-accent hover:bg-accent-hover focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-accent transition-all transform hover:-translate-y-0.5" type="submit">
+                                Book Your Ride Now
+                                <span class="material-symbols-outlined ml-2">arrow_forward</span>
+</button>
+<p class="mt-4 text-center text-xs text-gray-500 dark:text-gray-400">
+                                By clicking "Book Your Ride Now", you agree to our Terms of Service and Privacy Policy. A representative will contact you shortly via WhatsApp to confirm the booking.
+                            </p>
+</div>
+</form>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-white dark:bg-[#111318] border-t border-[#f0f1f4] dark:border-gray-800 py-8 px-10 mt-auto">
+<div class="flex flex-col md:flex-row justify-between items-center gap-4">
+<div class="flex items-center gap-2 text-[#111318] dark:text-white">
+<span class="material-symbols-outlined text-primary">local_taxi</span>
+<span class="text-sm font-bold">Lanka Ride Tours</span>
+</div>
+<p class="text-xs text-gray-500 dark:text-gray-400">© 2023 Lanka Ride Tours. All rights reserved.</p>
+</div>
+</footer>
+</body></html>
